@@ -1,0 +1,21 @@
+PROJECT OBSERVATIONS
+
+1. The dataset was successfully cleaned by handling missing values and removing duplicate records.
+
+2. Outliers were identified in numeric columns using the IQR method.
+
+3. Sales values show significant variation across different orders.
+
+4. Profit is positively correlated with Sales, although some high-sales orders resulted in low or negative profit.
+
+5. Technology products generated higher sales compared to other categories.
+
+6. Certain regions contributed more orders than others.
+
+7. The correlation heatmap helped identify relationships among numeric features.
+
+8. The cleaned dataset is more reliable for analysis and visualization.
+
+9. Visualizations made it easier to identify trends, distributions, and anomalies.
+
+10. This project demonstrates the complete workflow of data preprocessing, exploratory analysis, and visualization.
